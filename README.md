@@ -32,7 +32,7 @@ A powerful PDF to EPUB converter with OCR (Optical Character Recognition) suppor
 
 ```bash
 # Clone the repository
-git clone https://github.com/Easychris/pdf2epub-ocr.git
+git clone https://github.com/EasyChris/pdf2epub-ocr.git
 cd pdf2epub-ocr
 
 # Create virtual environment
@@ -152,7 +152,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### 📧 Contact
 
-- GitHub: [@Easychris](https://github.com/Easychris)
+- GitHub: [@EasyChris](https://github.com/EasyChris)
 - Email: chris@afox.cc
 
 ---
@@ -185,7 +185,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ```bash
 # 克隆仓库
-git clone https://github.com/Easychris/pdf2epub-ocr.git
+git clone https://github.com/EasyChris/pdf2epub-ocr.git
 cd pdf2epub-ocr
 
 # 创建虚拟环境
@@ -305,7 +305,7 @@ pdf2epub-ocr/
 
 ### 📧 联系方式
 
-- GitHub: [@Easychris](https://github.com/Easychris)
+- GitHub: [@EasyChris](https://github.com/EasyChris)
 - 邮箱: chris@afox.cc
 
 ---
